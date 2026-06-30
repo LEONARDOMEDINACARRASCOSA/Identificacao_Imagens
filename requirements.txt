@@ -1,5 +1,5 @@
 ultralytics
 streamlit
-opencv2
+opencv-python-headless
 numpy
-PIL
+Pillow
